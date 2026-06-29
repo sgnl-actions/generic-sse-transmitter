@@ -42,8 +42,8 @@ inputs:
     description: Optional destination URL override (defaults to ADDRESS environment variable)
     required: false
     validation:
+      min: 1
       max: 500
-      regex: ^https?://.*
 
   addressSuffix:
     type: text
